@@ -1,6 +1,9 @@
 # Python-SiliconValley-Projects
 <!-- 尚硅谷Python案例复现 -->
 
+/*2026.12.26*/
+上传14_getter和setter案例
+
 /*2026.12.25*/
 上传13_三种访问权限案例
 
