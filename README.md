@@ -1,6 +1,10 @@
 # Python-SiliconValley-Projects
 <!-- 尚硅谷Python案例复现 -->
 
+
+/*2027.1.2*/
+上传16_object类案例
+
 /*2027.1.1*/
 上传103_getter和setter笔记
 
